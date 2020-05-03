@@ -1,5 +1,12 @@
-MENU:
+Todos los métodos siempre retornarán un objeto de tipo ResponseG, el cual contiene la siguiente estructura:
+`interface ResponseG {
+    error: any;
+    warning: any;
+    info: any;
+    item: any | any[];
+}`
 
+Los distintos controladores con sus url son:
 1. Users
 1. Langs
 1. Service Type
