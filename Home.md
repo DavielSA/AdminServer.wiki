@@ -7,7 +7,7 @@ Todos los métodos siempre retornarán un objeto de tipo ResponseG, el cual cont
 }`
 
 Los distintos controladores con sus url son:
-1. Users
+1. [Users](https://github.com/DavielSA/AdminServer/wiki/ctrl.user)
 1. Langs
 1. Service Type
 1. Services
